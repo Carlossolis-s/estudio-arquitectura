@@ -1,0 +1,10 @@
+.vercel
+
+# Carpeta de fotos crudas del cliente (duplica img/proyectos, que es lo que usa el sitio)
+/proyectos/
+
+# Config local de Claude Code
+.claude/
+
+# Sistema
+.DS_Store
